@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+github_profile.json
+.env
